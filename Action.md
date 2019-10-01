@@ -7,7 +7,7 @@ When an action is triggered via `click` or `submit` the target element will have
 ## Usage
 
 ```es6
-let action = Action.create({name:'my-action', handler:(resolve, reject, data) => resolve(data)})
+Action.create(options)
 ```
 
 ## Example: Basic Form

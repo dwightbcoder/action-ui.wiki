@@ -1,1 +1,4 @@
-Welcome to the action-ui wiki!
+Welcome to the Action UI wiki! This document is currently **In Progress**
+
+# Documentation
+* [`class` Action](../Action)

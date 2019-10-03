@@ -1,12 +1,14 @@
 Welcome to the Action UI wiki! This document is currently **In Progress**
 
 # Topics
-* [Get Started](./Controller)
+* [Get Started](./Get_Started)
 
 # Documentation
 * [`class` Action](./Action)
 * [`class` Model](./Model)
 * [`class` View](./View)
+  * [`class` ViewFile](./ViewFile)
+  * [`class` ViewHandlebars](./ViewHandlebars)
 * [`class` Controller](./Controller)
 * [`class` Router](./Router)
 * [`class` Util](./Util)

@@ -32,9 +32,23 @@ import * as ActionUI from './node_modules/@dwightbcoder/action-ui/dist/es6/index
 <script src="./node_modules/@dwightbcoder/action-ui/dist/action-ui.min.js"></script>
 ```
 
+It is recommended that you build your app within an es6 module file such as `app.js` and include it as a module within your `index.html` such as:
+
+```html
+<script type="module" src="app.js"></script>
+```
+
+### Example SPA app.js
+
+```es6
+import { Action, Router, ViewHandlebars as View } from 'dist/es6/index.js'
+// Create your actions, controllers, models, and views here
+Router.start()
+```
+
+(See examples for more information)
 
 ## 3. Profit
 
 That's all there is to getting setup!
 
-For more information jump into our provided examples.

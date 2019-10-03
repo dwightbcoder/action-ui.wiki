@@ -31,8 +31,16 @@ Whenever a view's model changes all elements matching `[ui-view="{name}"]` will 
 You can also trigger this manually using `view.render()`
 
 ```es6
+let model = new Model( { username: 'Guest' } )
+let view = new ViewFile('sidebar', 'sidebar', model )
+model.username = 'John Doe' // Trigger loading and rendering of the view
+```
+
+_or_
+
+```es6
 let view = new ViewFile('sidebar')
-view.model.username = 'Guest' // Trigger loading and rendering of the view
+view.model.username = 'John Name' // Since the model was not manually specified `username` starts as `undefined`
 ```
 
 Unless explicitly fetched using `view.fetch()` external files will not be loaded until `render()` is triggered

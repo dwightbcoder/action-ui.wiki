@@ -7,7 +7,7 @@ Designed as a JsonApi data store with fetching and paging support. Currently **r
 See parent class [Model](./Model) documentation for more information.
 
 ```es6
-constructor( String baseUrl [, Array|Object model] )
+constructor( String baseUrl [, Array|Object model] ) {}
 Model sync( Object json )
 Promise fetch( String type [, var id] )
 Promise page( String type [, int page = 1 [, int size = 0]] )

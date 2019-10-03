@@ -16,7 +16,7 @@ Action UI has **no dependencies** and is available as a single-file bundle that 
   * [`class` JsonApi](./JsonApi)
 * [`class` View](./View)
   * [`class` ViewFile](./ViewFile)
-  * [`class` ViewHandlebars](./ViewHandlebars)
+    * [`class` ViewHandlebars](./ViewHandlebars)
 * [`class` Controller](./Controller)
 * [`static` Router](./Router)
 * [Utility Functions](./Util)

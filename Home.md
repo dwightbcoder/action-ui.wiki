@@ -8,7 +8,7 @@ Action UI has **no dependencies** and is available as a single-file bundle that 
 * [Getting Started](./Getting_Started)
 * Using Actions to power your user interface
 * Using Views to dynamically load and render content
-* Using the JsonApi data store to simplify backend connections
+* [Using the JsonApi data store to simplify backend connections](./JsonApi)
 * Implementing a SPA with a full Action UI powered MVC stack
 * [Handlebars integration with pre-compiled templates](./ViewHandlebars#precompiled-templates)
 

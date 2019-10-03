@@ -1,7 +1,7 @@
 Welcome to the Action UI wiki! This document is currently **In Progress**
 
 # Topics
-* [Get Started](./Get_Started)
+* [Getting Started](./Getting_Started)
 
 # Documentation
 * [`class` Action](./Action)

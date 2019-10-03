@@ -1,5 +1,7 @@
 Welcome to the Action UI wiki! This document is currently **In Progress**
 
+Action UI has **no dependencies** and is available as a single-file bundle that is only **16KB**
+
 # Topics
 * [Getting Started](./Getting_Started)
 * Using Actions to power your user interface

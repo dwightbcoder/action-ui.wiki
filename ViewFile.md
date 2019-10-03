@@ -33,7 +33,7 @@ You can also trigger this manually using `view.render()`
 ```es6
 let model = new Model( { username: 'Guest' } )
 let view = new ViewFile('sidebar', 'sidebar', model )
-model.username = 'John Doe' // Trigger loading and rendering of the view
+model.username = 'John Doe' // Identical to view.model.username
 ```
 
 _or_

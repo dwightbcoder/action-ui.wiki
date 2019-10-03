@@ -20,4 +20,19 @@ String fileName  // The file name with extension, such as `"sidebar.html"`
 String fullPath  // The full path and file name with extension, such as: `"view/sidebar.html"`
 ```
 
+### Options
+* `String basePath = 'view/'` The base path view files are located
+* `String extension = 'html'` The view file name extension
+
 ## Usage
+
+Whenever a view's model changes all elements matching `[ui-view="{name}"]` will have their content updated.
+
+You can also trigger this manually using `view.render()`
+
+```es6
+let view = new ViewFile('sidebar')
+view.model.username = 'Guest' // Trigger loading and rendering of the view
+```
+
+Unless explicitly fetched using `view.fetch()` external files will not be loaded until `render()` is triggered

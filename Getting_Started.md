@@ -4,6 +4,7 @@ Action UI is a client-side library aimed at connecting functionality to a visual
 
 This guide is will help you quickly get setup and running in a new or existing project.
 
+
 ## Prerequisites
 
 While Action UI has **no dependencies** it does heavily implements standard ES6 JavaScript [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) and [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API).
@@ -17,6 +18,7 @@ ActionUI is designed to be used client-side in the browser either by simple drop
 
 Note that if you are using the bundle everything is packaged within the `ActionUI` root level object
 
+
 ## 2. Include Action UI
 
 ### Import using ES6
@@ -29,6 +31,7 @@ import * as ActionUI from './node_modules/@dwightbcoder/action-ui/dist/es6/index
 ```html
 <script src="./node_modules/@dwightbcoder/action-ui/dist/action-ui.min.js"></script>
 ```
+
 
 ## 3. Profit
 

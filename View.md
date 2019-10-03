@@ -18,10 +18,10 @@ class View {
 ### Properties
 
 ```es6
-String name // View name
-String html // Processed view html
-Model model // View model
-static Object options // Global View options
+String name  // View name
+String html  // Processed view html
+Model model  // View model
+static Object options  // Global View options
 ```
 
 ### Options

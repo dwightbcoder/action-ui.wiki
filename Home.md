@@ -2,7 +2,7 @@ Action UI is a ES6 Javascript framework for building event-base user interfaces
 
 The goal of this package is to make decoupled event-driven API-powered websites and applications simpler to produce with minimal learning curve.
 
-Action UI has **no dependencies** and is available as a single-file bundle that is only **16KB**
+Action UI has **no dependencies** and is available as a single-file bundle that is less than **30KB**
 
 # Topics
 * [Getting Started](./Getting_Started)

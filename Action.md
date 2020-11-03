@@ -30,7 +30,7 @@ You can respond to this Action by listening to the after event:
 ```es6
 document.addEventListener('action.after', e =>
 {
-    alert('Action finished: ' e.detail.name)
+    alert('Action finished: ', e.detail.name)
     console.log('action.after', e.detail)
 })
 ```

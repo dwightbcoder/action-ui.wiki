@@ -41,7 +41,7 @@ view.model.username = 'Guest' // Will trigger the view to load and render into a
 
 If you have precompiled all of your templates, such as with the command:
 ```bash
-npx handlebars view/ -f view.precompiled.js -e has
+npx handlebars view/ -f view.precompiled.js -e hbs
 ```
 
 After loading the precompiled js any template will be automatically used instead of fetched from external files.
